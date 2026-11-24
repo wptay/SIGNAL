@@ -3,6 +3,8 @@
 [SIGNAL Webpage](https://wptay.github.io/index.html)
 
 ## Graph Neural Networks
+- [FD-MVGCL: Adaptive Multi-view Graph Contrastive Learning via Fractional Continuous Dynamics](https://github.com/YananZhao0630/FD-MVGCL)
+- [Return to Basics: Very Simple Graph Contrastive Learning via Noise Cancellation Principle](https://github.com/YananZhao0630/BackToBasics-GCL)
 - [Neural Fractional Attention Differential Equations](https://github.com/cuiwjTech/NeurIPS2025_FADE)
 - [Personalized Subgraph Federated Learning with Sheaf Collaboration](https://github.com/CarrieWFF/FedSheafHN)
 - [Graph Distributional Signals for Regularization in Graph Neural Networks](https://github.com/YananZhao0630/Graph-Distributional-Signals-for-Regularization-in-GNNs)
@@ -19,7 +21,8 @@
 - [Leveraging Label Non-Uniformity For Node Classification In Graph Neural Networks](https://github.com/amblee0306/label-non-uniformity-gnn)
 - [SGAT: Simplicial Graph Attention Network](https://github.com/amblee0306/Simplicial-Graph-Attention-Network)
 
-## Robustness
+## Robustness, Trustworthiness, Safety
+- [Contrastive Conformal Sets](https://github.com/Y-kht/ccs_official)
 - [Coupling Graph Neural Networks with Fractional Order Continuous Dynamics: A Robustness Study](https://github.com/zknus/AAAI2024-FROND-Robustness)
 - [Adversarial Robustness in Graph Neural Networks: A Hamiltonian Approach](https://github.com/zknus/NeurIPS-2023-HANG-Robustness)
 - [On the Robustness of Graph Neural Diffusion to Topology Perturbations](https://github.com/zknus/Robustness-of-Graph-Neural-Diffusion)
