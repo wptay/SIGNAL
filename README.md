@@ -30,6 +30,8 @@
 - [Error-Correcting Output Codes With Ensemble Diversity For Robust Learning In Neural Networks](https://gitlab.com/songy0123/error-correcting-neural-network)
 
 ## Perception
+- [LAWS: Lidar-anchored multimodal weather synthesis with physically grounded 4D dynamics](https://github.com/eonsm/laws) 
+- [CultureVidBench: Benchmarking cultural understanding in text-to-video generation](https://hanxjing.github.io/CultureVidBench) 
 - [UAVScenes: A Multi‑Modal Dataset for UAVs](https://github.com/sijieaaa/UAVScenes)
 - [Multi-Modal Aerial-Ground Cross-View Place Recognition with Neural ODEs](https://github.com/sijieaaa/AGPlace)
 - [Modulo Video Recovery via Selective Spatiotemporal Vision Transformer](https://github.com/geng23366272/folded-HDR-video-reconstruction)
